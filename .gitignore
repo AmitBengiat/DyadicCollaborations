@@ -1,0 +1,10 @@
+# Code-only repository: ignore everything, then whitelist source files
+*
+!*/
+!*.py
+!.gitignore
+!README.md
+!requirements.txt
+.venv/
+.idea/
+__pycache__/

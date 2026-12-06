@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+matplotlib
+scikit-learn
+statsmodels
+tslearn
+pyarrow
+neo4j
